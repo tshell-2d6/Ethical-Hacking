@@ -1,9 +1,8 @@
-# Time to Spoof
-
+# ARP Spoofing
 ARP spoofing is a common form of a network attack that is used for a Man-in-the-Middle attack, where network traffic can be intercepted from a user and passed on. 
 A lot of the times this can happen without being noticed, unless you have a tool to seek out this type of attack. 
 That is what we are going to do here: Scan for and Perform an ARP spoof attack against the MSL2 server. 
-
+## Time to Spoof
 1. Open the Kali, pfSense, and MSL2 VMs within VirtualBox.
 2. Run the netdiscover command to bring up the IPs for the VMs.
 ``` 
@@ -49,3 +48,4 @@ Captures like the following should appear within the **urlsnarf** window:
 6. To close out and reset the ARP tables once captured, return to each terminal window within the Kali machine and hit *CTRL+C*.
 
 Once completer, we have a list of traffic that has been intercepted from our MSL2 target VM through an ARP Spoof or a Man-in-the-Middle attack. This whole process can also be put together in a [python script](./arpSpoof.py) to be run automatically when executed, and stopped when you type on your keyboard. 
+Now that the spoof has been performed, we can work on [Detecting and Defending](./Detecting-ARP-Spoof.md) against the spoof.
