@@ -42,4 +42,4 @@ After you connect, it may seem that the interface isn't responsive. Type the **l
 whoami
 reboot
 ```
-The MSL2 VM should restart and return to the sign-in page. Now that everything is connected and the VMs work with each other, the hacking shall commence. Move on to the next part [here](../Part-1/Arp-Spoof.md).
+The MSL2 VM should restart and return to the sign-in page. Now that everything is connected and the VMs work with each other, the hacking shall commence. Move on to the next part [here](../Part-1/ARP-Spoofing/Arp-Spoof.md).
