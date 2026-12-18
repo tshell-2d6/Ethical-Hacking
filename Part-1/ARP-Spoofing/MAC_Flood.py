@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MAC flooder (CAM-table overflow) for an isolated lab environment.
+MAC flooder (CAM-table overflow)
 
 Sends a large volume of Ethernet frames, each with a randomly generated
 source MAC address, out a chosen interface. A switch learns a MAC->port
@@ -13,19 +13,14 @@ Intended for authorized testing only -- e.g. against a switch you own on an
 isolated lab network. Running this against a switch you do not control is
 disruptive (it degrades the whole segment) and is not authorized use.
 
-Requirements:
-    pip install scapy
-    # Run as root on Linux. On Windows you also need Npcap.
+# -- Usage:
+# ---- sudo python3 mac_flood.py -i <iface> [-c <count>] [--delay <seconds>]
+# ------ -i / --iface   interface to flood out of (e.g. eth0)
+# ------ -c / --count   number of frames to send; 0 = run until Ctrl+C (default 0)
+# ------ --delay        optional seconds to sleep between frames (default 0 = max rate)
 
-Usage:
-    sudo python3 mac_flood.py -i <iface> [-c <count>] [--delay <seconds>]
-
-    -i / --iface   interface to flood out of (e.g. eth0)
-    -c / --count   number of frames to send; 0 = run until Ctrl+C (default 0)
-    --delay        optional seconds to sleep between frames (default 0 = max rate)
-
-Example:
-    sudo python3 mac_flood.py -i eth0
+# -- Example:
+# --  sudo python3 mac_flood.py -i eth0
 """
 
 # --- Imports ----------------------------------------------------------------
